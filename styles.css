@@ -1,0 +1,55 @@
+/*Estructura general de la pagina*/
+*{
+    margin: 0; /*margenes exterio*/
+    padding: 0; /*margenes interior*/
+    box-sizing: border-box; /*para que se incluyan deltro del ancho (padding y borde)*/
+}
+
+body {
+    background-color: #100d18; /*color de fondo*/
+    color: white; /*color de texto*/
+    font-family: Arial, sans-serif; /*cambiar el tipo de letra*/
+}
+
+/*-----------------------------------*/
+
+
+.menu h1{
+    font-size: 28px;  /*aumenta el tamaño del título*/
+    color: #c084fc; /* leda un tono morado*/
+    letter-spacing: 2px /*separa las letras*/
+}
+.menu a{
+    text-decoration: none; /*elimina el subrayado*/
+    color: #c084fc; /*pone el color del texto*/
+}
+.menu ul{
+    list-style: none;
+    
+    
+}
+.menu{
+    display: flex; /*coloca las cosas en una fila*/
+
+    justify-content: space-between; /*separa el titulo y el menú, uno a cada extremo.*/
+
+    align-items: center; /*alinea vertical los elementos al centro.*/
+
+    padding: 20px 40px; /*añade espacio interio 20px arriba/abajo y 40px a los lados.*/
+
+    background-color: #191326; /*fondo morado oscuro*/
+
+    border-bottom: 2px solid #7838b8; /*linea morada debajo del encabezado*/
+
+    box-shadow: 0 4px 15px rgba(120, 56, 184, 0.25); /* pone una sombra debajo de la linea*/
+
+
+}
+nav ul{
+    display: flex; /*coloca las cosas en fila*/
+    gap: 30px; /*deja 30 píxeles entre ellos.*/
+    list-style: none; /*elimina los puntos de la lista*/
+}
+
+/*---------------------------------------------*/
+
